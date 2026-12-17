@@ -6,7 +6,12 @@ const App = () => {
   const [name,setName]=React.useState("")
 
   if(name==""){
-    return;
+    return (
+      <div>
+        <input onChange={(e)=>{setName(e.target.value)}}/>
+      </div>
+        
+    )
   }
   return (
     <div>
