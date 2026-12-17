@@ -15,11 +15,10 @@ const App = () => {
   // }
   return (
     <div>
-  {
-    name.length > 0 ? <div><input onChange={(e)=>{setName(e.target.value)}}/>
-        <p>{`Hello ${name}!`}</p></div> : <div><input onChange={(e)=>{setName(e.target.value)}}/></div>
-  }
-        
+      <input value={name} onChange={(e)=>{setName(e.target.value)}}/>
+{
+  name.trim() != "" && (<h3>Hello,{name}!</h3>)
+}
     </div>
   )
 }
