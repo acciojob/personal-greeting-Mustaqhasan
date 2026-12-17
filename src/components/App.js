@@ -4,6 +4,10 @@ import './../styles/App.css';
 
 const App = () => {
   const [name,setName]=React.useState("")
+
+  if(name==""){
+    return;
+  }
   return (
     <div>
         <input onChange={(e)=>{setName(e.target.value)}}/>
